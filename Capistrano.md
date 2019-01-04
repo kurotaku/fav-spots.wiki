@@ -140,6 +140,10 @@ set :ssh_options, {
 
 ```
 
+```.gitignore
+/config/deploy/*
+```
+
 ## unicornの設定を修正
 config/unicorn.rb　（前回のファイルからパスのみ変更）
 ```ruby
